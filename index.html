@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CM Punjab Scheme — Complete Guide to Apply, Check Eligibility &amp; Stay Safe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F7F2;
+    --paper-raise:#FFFFFF;
+    --ink:#142621;
+    --ink-soft:#3F534C;
+    --green:#0B6B4C;
+    --green-dark:#063D2C;
+    --green-pale:#E7F0EA;
+    --gold:#C68A2E;
+    --gold-pale:#F5E7CC;
+    --alert:#A3382B;
+    --alert-pale:#F6E4E0;
+    --line:#D8DED8;
+    --radius:14px;
+    --max:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Public Sans', sans-serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{
+    font-family:'Fraunces', serif;
+    color:var(--green-dark);
+    margin:0 0 .5em;
+    letter-spacing:-0.01em;
+  }
+  a{color:var(--green-dark);}
+  .mono{font-family:'IBM Plex Mono', monospace; letter-spacing:.02em;}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 28px;}
+
+  /* ---------- HEADER (single line) ---------- */
+  header.site{
+    width:100%;
+    border-bottom:1px solid var(--line);
+    background:var(--paper-raise);
+    position:sticky; top:0; z-index:50;
+  }
+  .header-line{
+    max-width:var(--max); margin:0 auto; padding:16px 28px;
+    display:flex; align-items:center; justify-content:space-between; gap:20px;
+    white-space:nowrap; overflow-x:auto;
+  }
+  .brand{
+    display:flex; align-items:center; gap:10px; flex-shrink:0;
+  }
+  .seal{
+    width:34px; height:34px; border-radius:50%;
+    background:conic-gradient(from 220deg, var(--green) 0deg 300deg, var(--gold) 300deg 360deg);
+    display:flex; align-items:center; justify-content:center; flex-shrink:0;
+  }
+  .seal span{
+    width:26px; height:26px; border-radius:50%; background:var(--paper-raise);
+    display:flex; align-items:center; justify-content:center;
+    font-family:'Fraunces', serif; font-weight:700; font-size:12px; color:var(--green-dark);
+  }
+  .brand-name{font-family:'Fraunces', serif; font-weight:600; font-size:1.05rem; color:var(--green-dark);}
+  .brand-name em{font-style:normal; color:var(--gold); font-weight:700;}
+  nav.crumbs{
+    display:flex; gap:22px; font-size:.86rem; color:var(--ink-soft);
+    flex-shrink:1; overflow-x:auto;
+  }
+  nav.crumbs a{color:var(--ink-soft); text-decoration:none; padding-bottom:2px; border-bottom:2px solid transparent; transition:.2s;}
+  nav.crumbs a:hover{color:var(--green-dark); border-color:var(--gold);}
+  .header-tag{font-size:.78rem; color:var(--ink-soft); flex-shrink:0;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    width:100%; background:linear-gradient(180deg, var(--green-pale) 0%, var(--paper) 100%);
+    padding:64px 0 56px; border-bottom:1px solid var(--line);
+  }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:'IBM Plex Mono', monospace; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--green-dark); background:var(--paper-raise); border:1px solid var(--line);
+    padding:6px 12px; border-radius:999px; margin-bottom:22px;
+  }
+  .eyebrow::before{content:"●"; color:var(--gold); font-size:.6rem;}
+  .hero h1{font-size:clamp(2rem, 4.2vw, 3.1rem); max-width:920px; font-weight:600;}
+  .hero p.lead{font-size:1.1rem; color:var(--ink-soft); max-width:760px; margin:18px 0 0;}
+  .hero .cta-row{margin-top:30px; display:flex; gap:16px; flex-wrap:wrap; align-items:center;}
+  .btn-primary{
+    background:var(--green); color:#fff; text-decoration:none; font-weight:600; font-size:.95rem;
+    padding:14px 26px; border-radius:10px; display:inline-flex; align-items:center; gap:10px;
+    box-shadow:0 6px 18px rgba(11,107,76,.28); transition:.2s;
+  }
+  .btn-primary:hover{background:var(--green-dark); transform:translateY(-1px);}
+  .verify-note{font-size:.85rem; color:var(--ink-soft); display:flex; align-items:center; gap:8px;}
+  .verify-note .dot{width:8px; height:8px; border-radius:50%; background:var(--green); flex-shrink:0;}
+
+  /* ---------- SECTIONS ---------- */
+  main section{padding:64px 0;}
+  main section.alt{background:var(--green-pale);}
+  .section-head{max-width:720px; margin-bottom:38px;}
+  .section-head .num{
+    font-family:'IBM Plex Mono', monospace; font-size:.78rem; color:var(--gold); letter-spacing:.1em;
+  }
+  .section-head h2{font-size:clamp(1.5rem, 2.6vw, 2rem); margin-top:6px;}
+  .section-head p{color:var(--ink-soft); margin-top:10px; font-size:1.02rem;}
+
+  /* card grid */
+  .grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:20px;}
+  .card{
+    background:var(--paper-raise); border:1px solid var(--line); border-radius:var(--radius);
+    padding:26px; transition:.2s;
+  }
+  .card:hover{border-color:var(--green); box-shadow:0 10px 24px rgba(6,61,44,.08); transform:translateY(-2px);}
+  .card .tag{
+    font-family:'IBM Plex Mono', monospace; font-size:.68rem; text-transform:uppercase; letter-spacing:.1em;
+    color:var(--green); background:var(--green-pale); display:inline-block; padding:4px 10px; border-radius:6px;
+    margin-bottom:14px;
+  }
+  .card h3{font-size:1.15rem; margin-bottom:8px;}
+  .card p{color:var(--ink-soft); font-size:.95rem; margin:0;}
+
+  /* scheme spotlight rows */
+  .spotlight{
+    display:grid; grid-template-columns:64px 1fr; gap:22px; align-items:flex-start;
+    padding:26px 0; border-top:1px solid var(--line);
+  }
+  .spotlight:last-child{border-bottom:1px solid var(--line);}
+  .spotlight .icon{
+    width:56px; height:56px; border-radius:50%; background:var(--paper-raise); border:2px solid var(--green);
+    display:flex; align-items:center; justify-content:center; font-size:1.4rem; color:var(--green-dark); flex-shrink:0;
+  }
+  .spotlight h3{font-size:1.2rem; margin-bottom:6px;}
+  .spotlight p{color:var(--ink-soft); margin:0 0 8px; max-width:680px;}
+  .spotlight .src{font-family:'IBM Plex Mono', monospace; font-size:.75rem; color:var(--green-dark); background:var(--green-pale); padding:3px 9px; border-radius:6px; display:inline-block;}
+
+  /* steps */
+  .steps{counter-reset:step; display:grid; gap:16px;}
+  .step{
+    display:grid; grid-template-columns:auto 1fr; gap:18px; align-items:flex-start;
+    background:var(--paper-raise); border:1px solid var(--line); border-radius:var(--radius); padding:20px 24px;
+  }
+  .step::before{
+    counter-increment:step; content:counter(step);
+    font-family:'Fraunces', serif; font-weight:700; font-size:1.3rem; color:var(--gold);
+    background:var(--gold-pale); width:42px; height:42px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center; flex-shrink:0;
+  }
+  .step p{margin:0; color:var(--ink-soft);}
+  .step strong{color:var(--ink); font-family:'Public Sans',sans-serif;}
+
+  /* documents pills */
+  .pill-row{display:flex; flex-wrap:wrap; gap:10px; margin-top:8px;}
+  .pill{
+    background:var(--paper-raise); border:1px solid var(--line); border-radius:999px; padding:8px 16px;
+    font-size:.88rem; color:var(--ink-soft);
+  }
+
+  /* safety block */
+  .safety{
+    background:var(--alert-pale); border:1px solid #E3B7AC; border-radius:18px; padding:40px;
+    position:relative; overflow:hidden;
+  }
+  .safety::before{
+    content:"VERIFY BEFORE YOU TRUST"; position:absolute; top:14px; right:-40px; transform:rotate(6deg);
+    font-family:'IBM Plex Mono', monospace; font-size:.65rem; letter-spacing:.15em; color:#C7897C;
+    border:1px solid #C7897C; padding:3px 40px; opacity:.6;
+  }
+  .safety h2{color:var(--alert); font-size:1.6rem;}
+  .safety-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-top:22px;}
+  .safety-item{display:flex; gap:12px; align-items:flex-start;}
+  .safety-item .x{
+    width:26px; height:26px; border-radius:50%; background:var(--alert); color:#fff; flex-shrink:0;
+    display:flex; align-items:center; justify-content:center; font-size:.85rem; font-weight:700; margin-top:2px;
+  }
+  .safety-item p{margin:0; color:#5C2C24; font-size:.94rem;}
+
+  /* do / dont */
+  .do-dont{display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:10px;}
+  .do-dont .box{border-radius:var(--radius); padding:26px; border:1px solid var(--line); background:var(--paper-raise);}
+  .do-dont .box.do{border-top:4px solid var(--green);}
+  .do-dont .box.dont{border-top:4px solid var(--alert);}
+  .do-dont h3{font-size:1.05rem; margin-bottom:12px;}
+  .do-dont ul{margin:0; padding-left:20px; color:var(--ink-soft); font-size:.94rem;}
+  .do-dont li{margin-bottom:8px;}
+
+  /* who should apply */
+  .who-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px;}
+  .who-card{
+    background:var(--paper-raise); border:1px solid var(--line); border-radius:var(--radius);
+    padding:22px; text-align:left;
+  }
+  .who-card .role{font-family:'IBM Plex Mono', monospace; font-size:.7rem; letter-spacing:.08em; text-transform:uppercase; color:var(--gold);}
+  .who-card p{margin:8px 0 0; color:var(--ink-soft); font-size:.92rem;}
+
+  /* FAQ accordion */
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-item summary{
+    cursor:pointer; list-style:none; padding:20px 0; font-family:'Fraunces', serif; font-weight:600;
+    font-size:1.05rem; color:var(--ink); display:flex; justify-content:space-between; align-items:center; gap:16px;
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary::after{
+    content:"+"; font-family:'Public Sans',sans-serif; font-size:1.4rem; color:var(--green);
+    flex-shrink:0; transition:.2s;
+  }
+  .faq-item[open] summary::after{content:"–";}
+  .faq-item .a{color:var(--ink-soft); padding:0 0 22px; font-size:.96rem; max-width:760px;}
+
+  /* conclusion banner */
+  .conclusion{
+    background:var(--green-dark); color:#EFF6F1; border-radius:22px; padding:48px; margin-top:8px;
+    display:grid; grid-template-columns:1.4fr 1fr; gap:36px; align-items:center;
+  }
+  .conclusion h2{color:#fff;}
+  .conclusion p{color:#CFE3D8; font-size:1rem;}
+  .conclusion .badge-box{
+    background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.18); border-radius:16px; padding:24px;
+  }
+  .conclusion .badge-box .k{font-family:'IBM Plex Mono', monospace; font-size:.7rem; letter-spacing:.1em; color:var(--gold); text-transform:uppercase;}
+  .conclusion .badge-box p{color:#EFF6F1; font-size:.92rem; margin:8px 0 0;}
+
+  /* ---------- FOOTER ---------- */
+  footer.site{
+    background:var(--ink); color:#CFE0D6; padding:56px 0 28px; margin-top:20px;
+  }
+  .footer-grid{
+    display:grid; grid-template-columns:1.5fr 1fr 1fr 1fr; gap:32px; padding-bottom:36px; border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .footer-brand .brand-name{color:#fff;}
+  .footer-brand p{color:#9FB6A9; font-size:.9rem; max-width:280px; margin-top:12px;}
+  .footer-col h4{font-family:'Public Sans',sans-serif; font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:#8FAA9B; margin:0 0 16px;}
+  .footer-col a{display:block; color:#D7E6DC; text-decoration:none; font-size:.92rem; margin-bottom:10px; transition:.2s;}
+  .footer-col a:hover{color:var(--gold);}
+  .social-row{display:flex; gap:12px; margin-top:6px;}
+  .social-row a{
+    width:38px; height:38px; border-radius:50%; border:1px solid rgba(255,255,255,.2);
+    display:flex; align-items:center; justify-content:center; color:#EFF6F1; text-decoration:none; font-size:.85rem;
+    transition:.2s;
+  }
+  .social-row a:hover{background:var(--gold); border-color:var(--gold); color:var(--ink);}
+  .footer-bottom{
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; padding-top:24px;
+    font-size:.82rem; color:#7F9A8C;
+  }
+
+  @media (max-width:760px){
+    .conclusion{grid-template-columns:1fr;}
+    .do-dont{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .spotlight{grid-template-columns:48px 1fr;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="header-line">
+    <div class="brand">
+      <div class="seal"><span>PB</span></div>
+      <span class="brand-name">Punjab Citizen<em>Guide</em></span>
+    </div>
+    <nav class="crumbs">
+      <a href="#what-is">What It Is</a>
+      <a href="#categories">Categories</a>
+      <a href="#spotlight">Featured Schemes</a>
+      <a href="#apply">How to Apply</a>
+      <a href="#safety">Stay Safe</a>
+      <a href="#faq">FAQs</a>
+    </nav>
+    <span class="header-tag">Independent guide · not a government portal</span>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Public Welfare Programs · Punjab</span>
+      <h1>CM Punjab Scheme: the complete guide to apply, check eligibility, and stay safe</h1>
+      <p class="lead">
+        "CM Punjab scheme" is not one program — it's an umbrella term for dozens of welfare, education, health,
+        housing, solar, and business initiatives launched under the Chief Minister of Punjab. This guide walks
+        through what exists, who qualifies, and how to apply without falling for a fake link. For the current list
+        of live programs, always cross-check with the <a href="https://cmpunjabportal.pk/" target="_blank" rel="noopener"><strong>cm punjab scheme</strong></a> portal before submitting any documents.
+      </p>
+      <div class="cta-row">
+        <a class="btn-primary" href="#categories">Explore the scheme categories ↓</a>
+        <span class="verify-note"><span class="dot"></span> Always verify eligibility on an official .pk domain</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="what-is">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="num">01 — Overview</span>
+        <h2>What is the "CM Punjab scheme," exactly?</h2>
+        <p>
+          It's a general search term, not a single application. Different departments run their own initiatives
+          under the Chief Minister of Punjab's name — one for students, another for farmers, another for
+          low-income families, another for patients. Each has its own rules, documents, and deadline, so treating
+          them as one program is the fastest way to apply for the wrong thing.
+        </p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <span class="tag">Why it matters</span>
+          <h3>Real problems, real relief</h3>
+          <p>These programs are built to ease pressure on families struggling with education costs, electricity
+          bills, medical bills, business financing, or housing — support that can meaningfully change a household's
+          situation when it's used correctly.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Why it's confusing</span>
+          <h3>One name, many programs</h3>
+          <p>A laptop scheme, a housing plot scheme, and a cancer-treatment initiative can all be called a
+          "CM Punjab scheme" in casual conversation, even though they sit under entirely different departments
+          and portals.</p>
+        </div>
+        <div class="card">
+          <span class="tag">What to do first</span>
+          <h3>Match the need, then verify</h3>
+          <p>Identify which category fits your situation, then confirm the specific eligibility rules and
+          application link directly from the relevant official government source — never from a shared social
+          post alone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="categories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="num">02 — Categories</span>
+        <h2>The main types of CM Punjab schemes</h2>
+        <p>Programs shift over time, so treat this as a map of categories to search for rather than a fixed list —
+        always confirm what's currently active on the official portal.</p>
+      </div>
+      <div class="grid">
+        <div class="card"><span class="tag">Education</span><h3>Laptops, scholarships, transport</h3><p>Supports students and youth with digital access and study-related costs.</p></div>
+        <div class="card"><span class="tag">Health</span><h3>Treatment &amp; medical support</h3><p>Aimed at patients and families facing serious illness or high treatment costs.</p></div>
+        <div class="card"><span class="tag">Business</span><h3>Loans &amp; startup finance</h3><p>Built for small business owners and young entrepreneurs needing capital.</p></div>
+        <div class="card"><span class="tag">Agriculture</span><h3>Equipment &amp; subsidies</h3><p>Directed at farmers and growers who need machinery or input support.</p></div>
+        <div class="card"><span class="tag">Housing</span><h3>Land &amp; housing support</h3><p>For homeless or low-income families seeking a path toward ownership.</p></div>
+        <div class="card"><span class="tag">Energy</span><h3>Solar &amp; electricity relief</h3><p>Reduces power bills for poor households through free or subsidised solar.</p></div>
+        <div class="card"><span class="tag">Social welfare</span><h3>Widows, orphans, minorities</h3><p>Financial and protection support for the most vulnerable citizens.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="spotlight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="num">03 — Featured Programs</span>
+        <h2>Four schemes people search for most</h2>
+        <p>A closer look at the categories generating the highest volume of questions, based on their official
+        program portals.</p>
+      </div>
+
+      <div class="spotlight">
+        <div class="icon">🏠</div>
+        <div>
+          <h3>Housing — Apni Zameen Apna Ghar</h3>
+          <p>The official Apni Zameen Apna Ghar portal describes a free 3-marla plot initiative for poor and
+          homeless families, launched under the Chief Minister of Punjab. Because demand is high and plots are
+          limited, verification tends to be strict — check district availability and required documents before
+          applying.</p>
+          <span class="src">Source: official Apni Zameen Apna Ghar portal</span>
+        </div>
+      </div>
+
+      <div class="spotlight">
+        <div class="icon">☀️</div>
+        <div>
+          <h3>Solar — Free Solar Panel Scheme</h3>
+          <p>The official CM Punjab Free Solar Panel Scheme portal outlines a plan to provide up to 100,000 free
+          solar systems to eligible poor households, helping cut electricity costs. Apply only through the
+          official portal — agents promising "guaranteed approval" for a fee are not part of the real process.</p>
+          <span class="src">Source: official Free Solar Panel Scheme portal</span>
+        </div>
+      </div>
+
+      <div class="spotlight">
+        <div class="icon">💻</div>
+        <div>
+          <h3>Education — Laptop Program</h3>
+          <p>The official CM Punjab Laptop Program portal confirms Phase-II applications are open, with a listed
+          contact email for queries and complaints. Eligibility usually depends on enrollment status, academic
+          standing, and institution type, so check the criteria closely before applying.</p>
+          <span class="src">Source: official Laptop Program (Phase-II) portal</span>
+        </div>
+      </div>
+
+      <div class="spotlight">
+        <div class="icon">🩺</div>
+        <div>
+          <h3>Health &amp; social protection</h3>
+          <p>The Punjab Government's flagship projects page lists the Special Initiative for Cancer Patients and
+          the Rahmat Card Program — support aimed at cancer patients, widows, and orphans respectively. Hospital
+          requirements and registration steps should be confirmed with the relevant department directly.</p>
+          <span class="src">Source: Punjab Government flagship projects page</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="apply">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="num">04 — Process</span>
+        <h2>How to apply, step by step</h2>
+        <p>The exact process varies by scheme, but most follow a similar shape.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><p><strong>Confirm eligibility first.</strong> Read the official rules for the specific scheme before doing anything else — this is the step most applicants skip.</p></div>
+        <div class="step"><p><strong>Gather your documents.</strong> CNIC, income proof, and scheme-specific records, prepared in advance so the form isn't submitted with gaps.</p></div>
+        <div class="step"><p><strong>Go to the official portal.</strong> Type the address directly or use a verified government link — never a forwarded WhatsApp message.</p></div>
+        <div class="step"><p><strong>Enter details and upload documents.</strong> Double-check CNIC number, mobile number, and address before submitting.</p></div>
+        <div class="step"><p><strong>Save your tracking ID.</strong> Keep a copy of your <span class="mono">application receipt</span> — it's usually the only way to check status later.</p></div>
+        <div class="step"><p><strong>Check status through official channels only.</strong> Use CNIC, tracking ID, or registered mobile number on the real portal, or contact the department helpline.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="num">05 — Documents &amp; Eligibility</span>
+        <h2>What you'll typically be asked for</h2>
+        <p>Requirements vary by scheme, but most draw from the same pool of documents.</p>
+      </div>
+      <div class="pill-row">
+        <span class="pill">CNIC</span>
+        <span class="pill">Family registration details</span>
+        <span class="pill">Domicile</span>
+        <span class="pill">Income proof</span>
+        <span class="pill">Student / academic record</span>
+        <span class="pill">Land record</span>
+        <span class="pill">Electricity bill</span>
+        <span class="pill">Disability certificate</span>
+        <span class="pill">Medical record</span>
+        <span class="pill">Bank details</span>
+        <span class="pill">Employer information</span>
+      </div>
+      <p style="margin-top:22px; color:var(--ink-soft); max-width:720px;">
+        Eligibility follows the same logic: a laptop scheme looks at enrollment and academic standing, a housing
+        scheme looks at homelessness or income level, a solar scheme looks at electricity usage and household
+        income, and a business scheme looks at entrepreneurial intent. Never assume eligibility — read the specific
+        rules for the specific scheme.
+      </p>
+    </div>
+  </section>
+
+  <section class="alt" id="safety">
+    <div class="wrap">
+      <div class="safety">
+        <h2>Stay safe while applying</h2>
+        <p style="color:#5C2C24; max-width:640px;">Public interest in these schemes attracts fake agents and
+        scam pages. A few habits keep you protected.</p>
+        <div class="safety-grid">
+          <div class="safety-item"><span class="x">✕</span><p>Never pay anyone claiming "guaranteed approval" — genuine schemes don't sell outcomes.</p></div>
+          <div class="safety-item"><span class="x">✕</span><p>Never share your OTP, bank PIN, or mobile wallet PIN with anyone, ever.</p></div>
+          <div class="safety-item"><span class="x">✕</span><p>Don't send CNIC copies to random WhatsApp numbers, even if they claim to represent a department.</p></div>
+          <div class="safety-item"><span class="x">✕</span><p>Don't trust an unofficial Facebook page unless it links directly to a real government portal.</p></div>
+          <div class="safety-item"><span class="x">✕</span><p>Don't skip saving your application receipt or tracking ID — you'll need it later.</p></div>
+          <div class="safety-item"><span class="x">✕</span><p>Don't apply based on a screenshot alone — open the real portal yourself and re-check.</p></div>
+        </div>
+      </div>
+
+      <div class="do-dont" style="margin-top:32px;">
+        <div class="box do">
+          <h3>Common mistakes that cause rejection</h3>
+          <ul>
+            <li>Wrong CNIC or mobile number entered at submission</li>
+            <li>Outdated address or incomplete documents</li>
+            <li>Incorrect income information</li>
+            <li>Applying without reading eligibility rules first</li>
+            <li>Missing the application deadline</li>
+          </ul>
+        </div>
+        <div class="box dont">
+          <h3>Who should apply for what</h3>
+          <ul>
+            <li>Students → education-related schemes</li>
+            <li>Farmers → agriculture support programs</li>
+            <li>Low-income families → welfare, solar, housing</li>
+            <li>Patients → health and treatment schemes</li>
+            <li>Entrepreneurs → business finance programs</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="num">06 — FAQs</span>
+        <h2>Frequently asked questions</h2>
+      </div>
+
+      <details class="faq-item" open>
+        <summary>Is there only one CM Punjab scheme?</summary>
+        <div class="a">No. It's an umbrella term covering many separate programs, each with its own eligibility, documents, benefits, and application process.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How can I apply for a CM Punjab scheme?</summary>
+        <div class="a">Through the official portal of the relevant scheme or department. Always verify the link comes from an official Punjab Government source before entering any personal details.</div>
+      </details>
+      <details class="faq-item">
+        <summary>What documents are usually needed?</summary>
+        <div class="a">Commonly: CNIC, domicile, income proof, family details, academic or land records, electricity bills, or medical documents — the exact list depends on the scheme.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How do I check my application status?</summary>
+        <div class="a">If the scheme has an online tracker, use your CNIC, tracking ID, application number, or registered mobile number. If not, contact the relevant department directly.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Is it free to apply?</summary>
+        <div class="a">Most government schemes are free to apply for. Don't pay any agent for "guaranteed approval" unless an official fee is clearly stated on the official portal itself.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How do I avoid fake CM Punjab scheme websites?</summary>
+        <div class="a">Use official government portals only, avoid links from strangers on WhatsApp, never pay an agent, never share your OTP or bank PIN, and verify every scheme through an official source before submitting anything.</div>
+      </details>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="conclusion">
+        <div>
+          <h2>Match the scheme to your need — then verify it twice</h2>
+          <p>CM Punjab schemes span education, health, housing, solar energy, business finance, agriculture, and
+          social welfare. Because each one carries its own rules, the safest approach is simple: identify your
+          category, read the official eligibility criteria, prepare your documents properly, and apply only
+          through a verified government source.</p>
+        </div>
+        <div class="badge-box">
+          <span class="k">Before you submit anything</span>
+          <p>Confirm the portal address, re-read the eligibility rules, and never hand over an OTP or bank PIN to
+          finish an application.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">Punjab Citizen<em>Guide</em></span>
+        <p>An independent explainer on public welfare programs in Punjab. Always confirm live scheme details on
+        official government portals before applying.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Twitter / X">x</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="YouTube">yt</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="#categories">Education</a>
+        <a href="#categories">Health</a>
+        <a href="#categories">Housing</a>
+        <a href="#categories">Agriculture</a>
+      </div>
+      <div class="footer-col">
+        <h4>Guide</h4>
+        <a href="#what-is">What it is</a>
+        <a href="#apply">How to apply</a>
+        <a href="#safety">Stay safe</a>
+        <a href="#faq">FAQs</a>
+      </div>
+      <div class="footer-col">
+        <h4>Stay safe</h4>
+        <a href="#safety">Report a scam pattern</a>
+        <a href="#safety">Verify a portal</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Punjab CitizenGuide. Informational content only — not affiliated with the Government of Punjab.</span>
+      <span>Always confirm details on official .pk government domains.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
